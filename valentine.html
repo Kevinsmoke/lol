@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Ma Valentine 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #ffd6e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    width: 360px;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(255,105,180,0.4);
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: #ff2f7a;
+}
+
+p {
+    color: #ff6fa5;
+    font-size: 18px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+button {
+    width: 45%;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.yes {
+    background: linear-gradient(135deg, #ff4f9a, #ff85b3);
+    color: white;
+}
+
+.no {
+    background: white;
+    color: #ff4f9a;
+    border: 2px solid #ff4f9a;
+}
+
+/* Page OUI */
+.love-bg {
+    background: radial-gradient(circle, #ffb6c1, #ff69b4);
+}
+
+.love h1 {
+    font-size: 36px;
+    color: #ff004f;
+}
+
+.love p {
+    font-size: 22px;
+}
+</style>
+</head>
+
+<body id="body">
+
+<div class="card" id="question">
+	<div class="top-text">💗 Pour Cylia 💗</div>
+        <div class="subtitle">💌 Lis ce petit mot… 💌</div>
+    <p>💌 De Kevin, l’amour de ta vie</p>
+    <h1>Veux-tu être ma Valentine ? 💝</h1>
+
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">Oui 💕</button>
+        <button class="no" onclick="sayNo()">Non 😔</button>
+    </div>
+</div>
+
+<div class="card hidden love" id="yes">
+    <h1>Je t’aime ❤️</h1>
+    <p>Tu as fait mon bonheur ! 💕💖</p>
+</div>
+
+<div class="card hidden" id="no">
+    <h1>😔</h1>
+    <p>Je t’aimerai quand même 💗</p>
+</div>
+
+<script>
+function sayYes() {
+    document.getElementById("question").classList.add("hidden");
+    document.getElementById("yes").classList.remove("hidden");
+    document.getElementById("body").classList.add("love-bg");
+}
+
+function sayNo() {
+    document.getElementById("question").classList.add("hidden");
+    document.getElementById("no").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
